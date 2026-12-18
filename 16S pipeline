@@ -1,0 +1,13 @@
+# 16S Amplicon Analysis Pipeline
+Instructions for processing PacBio Full-length 16S HiFi raw reads using NextFlow pipeline (https://github.com/PacificBiosciences/HiFi-16S-workflow)
+*Note: this analysis involved the use of an HPS due to high computational requirements
+
+## Section 1: running QC on raw read files
+- Download raw read files from _____ database using Project Accession Number ____
+- Install fastqc
+```bash
+sudo apt install fastqc
+```
+
+
+## Section 2: 
